@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>iamNarenA — Repositories Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1><a id="profileLink" href="https://github.com/iamNarenA" target="_blank" rel="noopener">iamNarenA</a> — Repositories</h1>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search repos..." aria-label="Search repositories" />
+      <select id="sort">
+        <option value="updated">Sort: Last updated</option>
+        <option value="name">Sort: Name (A→Z)</option>
+        <option value="stars">Sort: Stars (desc)</option>
+        <option value="language">Sort: Language</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <div id="stats" class="stats">Loading repositories…</div>
+    <div id="grid" class="grid" aria-live="polite"></div>
+    <div id="empty" class="empty hidden">No repositories found.</div>
+  </main>
+
+  <footer class="footer">
+    <small>Data from GitHub API · Public repos only · <a href="https://docs.github.com/en/rest" target="_blank" rel="noopener">GitHub REST</a></small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
